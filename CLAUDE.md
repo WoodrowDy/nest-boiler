@@ -564,5 +564,3 @@ What the boilerplate does not do yet. Check this list before treating a behaviou
   but never read; `CustomDbLogger` exists but is not wired. 5xx are still logged by the filter.
 - **`@ApiDoc` does not list 409** among its standard errors, although the filter returns 409 for
   constraint violations.
-
-Local backlog notes live in `docs/TODO.md` and `docs/cmes-adoption-candidates.md` (git-ignored).
